@@ -1,6 +1,20 @@
 {
   "version": 2,
   "skills": {
+    "aeo": {
+      "source": "./.agents/skills/aeo",
+      "sourceType": "local",
+      "skillPath": "SKILL.md",
+      "computedHash": "0ccbd3a63117429874b4f91e6fd066ae523830b1c36380b4be1cac657e802c8d",
+      "installMode": "copy"
+    },
+    "free-reverse-engineer-seo": {
+      "source": "./.agents/skills/free-reverse-engineer-seo",
+      "sourceType": "local",
+      "skillPath": "SKILL.md",
+      "computedHash": "f24e7e78bccd5a2365be4ffa7c6a37040a1e90fc729b784fc8a4e92b138455dd",
+      "installMode": "copy"
+    },
     "internal-linking": {
       "source": "Illyism/seo-skills",
       "commit": "a158c36a1c2c84a44ee7a1ae69c009caf73e1a35",
